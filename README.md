@@ -13,7 +13,7 @@ This CPU is capable of executing a range of instructions from the MIPS instructi
 
 In a **single-cycle** CPU, each instruction must finish in one clock cycle, so the cycle's length is based on the time it takes for the slowest instruction. This is usually determined by the longest path an instruction takes, often the load word (lw) instruction.
 
-### MIPS Assembler [C++]
+### MIPS Assembler
 You can define your own program in MIPS Assembly, and then pass it to the MIPS Assembler, which will encode all the instructions into machine code. Afterwards, you can load the encoded instructions into the instruction memory.
 
 In the assembler directory, I'll include both the C++ source code and the executable binary. You can use the executable binary as follows:
